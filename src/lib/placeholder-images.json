@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "p1_1",
+      "description": "Front view of modern wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1491927570842-0261e477d937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2lyZWxlc3MlMjBoZWFkcGhvbmVzfGVufDB8fHx8MTc1ODg4ODczOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "p1_2",
+      "description": "Side view of modern wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1673056922464-de1b0c16df01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoZWFkcGhvbmVzJTIwc2lkZXxlbnwwfHx8fDE3NTg5NDc5MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones side"
+    },
+    {
+      "id": "p2_1",
+      "description": "A stylish leather backpack",
+      "imageUrl": "https://images.unsplash.com/photo-1682316967717-16b32a406559?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWF0aGVyJTIwYmFja3BhY2t8ZW58MHx8fHwxNzU4OTQyOTQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather backpack"
+    },
+    {
+      "id": "p3_1",
+      "description": "A sleek smartwatch displaying time",
+      "imageUrl": "https://images.unsplash.com/photo-1542541864-4abf21a55761?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydHdhdGNofGVufDB8fHx8MTc1ODkwMjYxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "p3_2",
+      "description": "A smartwatch on a person's wrist",
+      "imageUrl": "https://images.unsplash.com/photo-1667222318911-3fe54bf9109d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRjaCUyMHdyaXN0fGVufDB8fHx8MTc1ODg4MTg3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "watch wrist"
+    },
+    {
+      "id": "p4_1",
+      "description": "An electric kettle on a kitchen counter",
+      "imageUrl": "https://images.unsplash.com/photo-1650940925927-f4a30c930a4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbGVjdHJpYyUyMGtldHRsZXxlbnwwfHx8fDE3NTg4ODE4MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric kettle"
+    },
+    {
+      "id": "p5_1",
+      "description": "A portable bluetooth speaker",
+      "imageUrl": "https://images.unsplash.com/photo-1588131153911-a4ea5189fe19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc1ODg5MTkxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "p6_1",
+      "description": "A comfortable ergonomic office chair",
+      "imageUrl": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NTg5MTM2OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "p7_1",
+      "description": "A smart coffee maker",
+      "imageUrl": "https://images.unsplash.com/photo-1458060390477-1b8bc1cfe017?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NTg5MDY2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee maker"
+    },
+    {
+      "id": "p7_2",
+      "description": "Close up of coffee brewing in a smart coffee maker",
+      "imageUrl": "https://images.unsplash.com/photo-1677281786399-1edfbca0561c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicmV3aW5nJTIwY29mZmVlfGVufDB8fHx8MTc1ODk2NTI4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brewing coffee"
+    },
+    {
+      "id": "p8_1",
+      "description": "A high-performance gaming mouse",
+      "imageUrl": "https://images.unsplash.com/photo-1629429408708-3a59f51979c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2FtaW5nJTIwbW91c2V8ZW58MHx8fHwxNzU4OTY0MDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming mouse"
+    }
+  ]
 }
